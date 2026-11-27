@@ -1,0 +1,16 @@
+{
+  "name": "swastik-food-zone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Swastik Food Zone – premium restaurant website (static HTML + Tailwind CSS + vanilla JS)",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/styles.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./css/styles.css --watch",
+    "image": "node tools/optimize-images.js",
+    "serve": "npx --yes http-server . -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0",
+    "tailwindcss": "^3.4.17"
+  }
+}

@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Swastik Food Zone | Pure Veg Pizza, Burgers &amp; Cafe in Junagadh</title>
+  <meta name="description" content="Swastik Food Zone, Junagadh — freshly prepared pure vegetarian pizzas, loaded burgers, grilled sandwiches, creamy pasta, desserts and cold coffee near Talav Gate. Good Food. Great Moments." />
+  <meta name="theme-color" content="#080808" />
+  <link rel="canonical" href="https://swastikfoodzone.in/" />
+  <link rel="icon" href="assets/brand/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:site_name" content="Swastik Food Zone" />
+  <meta property="og:title" content="Swastik Food Zone — Good Food. Great Moments." />
+  <meta property="og:description" content="Pure vegetarian pizzas, burgers, sandwiches, pasta, desserts and beverages in Junagadh, Gujarat." />
+  <meta property="og:url" content="https://swastikfoodzone.in/" />
+  <meta property="og:image" content="https://swastikfoodzone.in/assets/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&display=swap" />
+
+  <!-- Hero image preload (LCP) -->
+  <link rel="preload" as="image" type="image/avif" imagesrcset="assets/images/hero-pizza-640.avif 640w, assets/images/hero-pizza-1280.avif 1280w" imagesizes="(min-width: 1024px) 46vw, 88vw" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Structured data: verified business details only -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "@id": "https://swastikfoodzone.in/#restaurant",
+    "name": "Swastik Food Zone",
+    "url": "https://swastikfoodzone.in/",
+    "logo": "https://swastikfoodzone.in/assets/brand/logo.png",
+    "image": "https://swastikfoodzone.in/assets/images/og-image.jpg",
+    "telephone": "+91-8156073175",
+    "servesCuisine": ["Pizza", "Burgers", "Sandwiches", "Pasta", "Fast Food", "Vegetarian"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop No. 4, Lake View Complex, Near Talav Gate",
+      "addressLocality": "Junagadh",
+      "addressRegion": "Gujarat",
+      "postalCode": "362001",
+      "addressCountry": "IN"
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Swastik+Food+Zone%2C+Lake+View+Complex%2C+Near+Talav+Gate%2C+Junagadh%2C+Gujarat+362001",
+    "sameAs": ["https://www.instagram.com/swastik_food_zone.29/"],
+    "hasMenu": "https://swastikfoodzone.in/#menu"
+  }
+  </script>
+</head>
+
+<body>
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-gold focus:px-5 focus:py-3 focus:font-semibold focus:text-ink">Skip to content</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="site-header" class="fixed inset-x-0 top-0 z-50 text-white">
+    <div class="container-site flex h-[72px] items-center justify-between gap-6 lg:h-20">
+      <a href="#home" class="relative z-10 shrink-0" aria-label="Swastik Food Zone — home">
+        <img class="logo-light h-10 w-auto lg:h-11" src="assets/brand/logo-light.png" width="274" height="112" alt="Swastik Food Zone" />
+        <img class="logo-dark h-10 w-auto lg:h-11" src="assets/brand/logo.png" width="274" height="112" alt="Swastik Food Zone" />
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:block">
+        <ul class="flex items-center gap-9">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#menu">Menu</a></li>
+          <li><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="relative z-10 flex items-center gap-3">
+        <a href="#menu" class="btn-gold hidden !min-h-[44px] !px-5 text-sm sm:inline-flex">
+          Explore Menu <span class="icon h-4 w-4" data-icon="arrow-right" aria-hidden="true"></span>
+        </a>
+        <button type="button" class="menu-toggle flex h-11 w-11 items-center justify-center rounded-full border border-white/25 transition-colors lg:hidden" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+          <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="fixed inset-0 z-40 flex overflow-hidden flex-col bg-ink text-white lg:hidden" role="dialog" aria-modal="true" aria-label="Site menu">
+    <div class="hero-glow pointer-events-none absolute -right-32 top-20 h-96 w-96"></div>
+    <nav aria-label="Mobile" class="container-site relative flex flex-1 flex-col justify-center overflow-y-auto pb-10 pt-28">
+      <ul class="space-y-1">
+        <li class="mm-item" style="--i:0"><a href="#home" class="flex items-baseline gap-4 py-2 text-[2.4rem] font-semibold tracking-tight"><span class="text-xs font-medium text-gold">01</span>Home</a></li>
+        <li class="mm-item" style="--i:1"><a href="#about" class="flex items-baseline gap-4 py-2 text-[2.4rem] font-semibold tracking-tight"><span class="text-xs font-medium text-gold">02</span>About</a></li>
+        <li class="mm-item" style="--i:2"><a href="#menu" class="flex items-baseline gap-4 py-2 text-[2.4rem] font-semibold tracking-tight"><span class="text-xs font-medium text-gold">03</span>Menu</a></li>
+        <li class="mm-item" style="--i:3"><a href="#gallery" class="flex items-baseline gap-4 py-2 text-[2.4rem] font-semibold tracking-tight"><span class="text-xs font-medium text-gold">04</span>Gallery</a></li>
+        <li class="mm-item" style="--i:4"><a href="#contact" class="flex items-baseline gap-4 py-2 text-[2.4rem] font-semibold tracking-tight"><span class="text-xs font-medium text-gold">05</span>Contact</a></li>
+      </ul>
+      <div class="mm-item mt-10 flex flex-col gap-3 sm:flex-row" style="--i:5">
+        <a href="#menu" class="btn-gold">Explore Menu <span class="icon h-4 w-4" data-icon="arrow-right"></span></a>
+        <a data-link="tel" href="tel:+918156073175" class="btn-ghost-light"><span class="icon h-4 w-4" data-icon="phone"></span> <span data-text="phoneDisplay">+91 81560 73175</span></a>
+      </div>
+      <p class="mm-item mt-10 text-sm leading-relaxed text-white/50" style="--i:6"><span data-text="addressShort">Lake View Complex, Near Talav Gate, Junagadh</span></p>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="relative overflow-hidden bg-ink text-white" aria-labelledby="hero-title">
+      <div class="hero-glow pointer-events-none absolute -right-40 top-10 h-[640px] w-[640px] lg:right-0"></div>
+      <div class="pointer-events-none absolute inset-0 opacity-[.035]" style="background-image:radial-gradient(#fff 1px,transparent 1px);background-size:22px 22px"></div>
+
+      <div class="container-site relative grid min-h-[100svh] items-center gap-10 pb-16 pt-24 sm:pt-28 lg:grid-cols-[1.05fr_1fr] lg:gap-6 lg:pb-20 lg:pt-32">
+        <div class="relative z-10 max-w-xl">
+          <p class="hero-anim inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[.04] py-2 pl-2 pr-4 text-[0.7rem] font-semibold uppercase tracking-[0.2em] text-white/85" style="--d:100">
+            <span class="flex h-6 w-6 items-center justify-center rounded-full bg-gold text-ink"><span class="icon h-3.5 w-3.5" data-icon="leaf"></span></span>
+            Pure Vegetarian Favourites
+          </p>
+          <h1 id="hero-title" class="mt-7 text-[3.1rem] font-semibold leading-[0.98] tracking-[-0.045em] min-[400px]:text-[3.5rem] sm:text-7xl xl:text-[5.6rem]">
+            <span class="hero-anim block" style="--d:200">Good Food.</span>
+            <span class="hero-anim block" style="--d:320"><span class="serif-accent text-gold">Great</span> Moments.</span>
+          </h1>
+          <p class="hero-anim mt-7 max-w-md text-base leading-relaxed text-white/65 sm:text-lg" style="--d:450">
+            Discover delicious flavours, freshly prepared favourites and unforgettable food moments at Swastik Food Zone.
+          </p>
+          <div class="hero-anim mt-9 flex flex-col gap-3 min-[400px]:flex-row" style="--d:560">
+            <a href="#menu" class="btn-gold">Explore Our Menu <span class="icon h-4 w-4" data-icon="arrow-right"></span></a>
+            <a href="#contact" class="btn-ghost-light"><span class="icon h-4 w-4" data-icon="map-pin"></span> Visit Us</a>
+          </div>
+
+          <dl class="hero-anim mt-12 hidden max-w-md sm:grid grid-cols-3 gap-4 border-t border-white/10 pt-7" style="--d:680">
+            <div><dt class="text-[0.7rem] uppercase tracking-[0.18em] text-white/40">Kitchen</dt><dd class="mt-1.5 text-sm font-medium">100% Veg</dd></div>
+            <div><dt class="text-[0.7rem] uppercase tracking-[0.18em] text-white/40">Opens</dt><dd class="mt-1.5 text-sm font-medium" data-text="openTime">10:00 AM</dd></div>
+            <div><dt class="text-[0.7rem] uppercase tracking-[0.18em] text-white/40">Find us</dt><dd class="mt-1.5 text-sm font-medium">Talav Gate</dd></div>
+          </dl>
+        </div>
+
+        <!-- Hero visual -->
+        <div class="relative mx-auto w-full max-w-[560px] lg:max-w-none">
+          <div class="relative mx-auto aspect-square w-[88%] lg:w-full" data-parallax="0.06">
+            <div class="absolute inset-[-6%] rounded-full border border-white/[.07]"></div>
+            <div class="absolute inset-[-14%] hidden rounded-full border border-dashed border-white/[.06] sm:block"></div>
+            <div class="hero-visual absolute inset-0 overflow-hidden rounded-full shadow-[0_40px_120px_-30px_rgba(245,196,0,.35)]">
+              <picture>
+                <source type="image/avif" srcset="assets/images/hero-pizza-640.avif 640w, assets/images/hero-pizza-1280.avif 1280w" sizes="(min-width: 1024px) 46vw, 88vw" />
+                <source type="image/webp" srcset="assets/images/hero-pizza-640.webp 640w, assets/images/hero-pizza-1280.webp 1280w" sizes="(min-width: 1024px) 46vw, 88vw" />
+                <img src="assets/images/hero-pizza-1280.webp" width="1024" height="1024" alt="Freshly baked margherita pizza topped with basil and mozzarella" class="h-full w-full scale-[1.12] object-cover" fetchpriority="high" decoding="async" />
+              </picture>
+            </div>
+          </div>
+
+          <!-- floating details -->
+          <div class="hero-anim absolute -left-1 bottom-[6%] flex items-center gap-3 rounded-2xl bg-white p-2.5 pr-5 text-ink shadow-lift sm:left-0" style="--d:900">
+            <span class="relative h-12 w-12 overflow-hidden rounded-xl">
+              <picture>
+                <source type="image/avif" srcset="assets/images/burger-veg-cheese-640.avif" />
+                <img src="assets/images/burger-veg-cheese-640.webp" width="640" height="640" alt="" class="h-full w-full object-cover" decoding="async" />
+              </picture>
+            </span>
+            <span>
+              <span class="block text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-body/50">Freshly made</span>
+              <span class="block text-sm font-semibold">Pizzas · Burgers · Shakes</span>
+            </span>
+          </div>
+          <div class="hero-anim absolute left-0 top-[2%] flex sm:left-auto sm:right-0 sm:top-[4%] h-24 w-24 flex-col items-center justify-center rounded-full bg-gold text-center text-ink shadow-lift sm:h-28 sm:w-28" style="--d:1050">
+            <span class="icon h-5 w-5" data-icon="chef-hat"></span>
+            <span class="mt-1 text-[0.66rem] font-bold uppercase leading-tight tracking-[0.12em]">Pure<br />Veg</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero-anim absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-[0.65rem] uppercase tracking-[0.3em] text-white/40 transition-colors hover:text-white lg:flex" style="--d:1200" aria-label="Scroll to About section">
+        Scroll
+        <span class="block h-10 w-px bg-gradient-to-b from-white/40 to-transparent"></span>
+      </a>
+    </section>
+
+    <!-- Marquee strip -->
+    <div class="overflow-hidden border-y border-white/10 bg-ink py-5 text-white" aria-hidden="true">
+      <div class="marquee-track flex w-max items-center gap-10 whitespace-nowrap text-lg font-medium tracking-tight sm:text-xl">
+        <span>Freshly Baked Pizza</span><span class="text-gold">✦</span><span>Loaded Burgers</span><span class="text-gold">✦</span><span>Grilled Sandwiches</span><span class="text-gold">✦</span><span>Creamy Pasta</span><span class="text-gold">✦</span><span>Sweet Desserts</span><span class="text-gold">✦</span><span>Cold Coffee</span><span class="text-gold">✦</span><span class="serif-accent text-2xl">Good Food · Great Moments</span><span class="text-gold">✦</span>
+        <span>Freshly Baked Pizza</span><span class="text-gold">✦</span><span>Loaded Burgers</span><span class="text-gold">✦</span><span>Grilled Sandwiches</span><span class="text-gold">✦</span><span>Creamy Pasta</span><span class="text-gold">✦</span><span>Sweet Desserts</span><span class="text-gold">✦</span><span>Cold Coffee</span><span class="text-gold">✦</span><span class="serif-accent text-2xl">Good Food · Great Moments</span><span class="text-gold">✦</span>
+      </div>
+    </div>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="section overflow-hidden bg-paper" aria-labelledby="about-title">
+      <div class="container-site grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
+        <div class="relative order-2 lg:order-1">
+          <div class="reveal-img relative aspect-[4/5] w-[82%] overflow-hidden rounded-[28px] shadow-lift sm:w-[74%]">
+            <picture>
+              <source type="image/avif" srcset="assets/images/sandwich-grilled-640.avif 640w, assets/images/sandwich-grilled-1280.avif 1280w" sizes="(min-width: 1024px) 34vw, 80vw" />
+              <source type="image/webp" srcset="assets/images/sandwich-grilled-640.webp 640w, assets/images/sandwich-grilled-1280.webp 1280w" sizes="(min-width: 1024px) 34vw, 80vw" />
+              <img src="assets/images/sandwich-grilled-1280.webp" width="1280" height="850" alt="Golden grilled vegetable sandwich served with dips" class="h-full w-full object-cover" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+          <div class="absolute bottom-[-6%] right-0 w-[52%] sm:w-[46%]" data-parallax="-0.05">
+            <div class="reveal aspect-square overflow-hidden rounded-[28px] border-[6px] border-paper shadow-lift" style="--d:250">
+              <picture>
+                <source type="image/avif" srcset="assets/images/burger-club-640.avif" />
+                <img src="assets/images/burger-club-640.webp" width="640" height="640" alt="Veg special club burger with melted cheese" class="h-full w-full object-cover" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </div>
+          <div class="reveal absolute left-[60%] top-[6%] hidden items-center gap-3 rounded-full bg-ink py-2.5 pl-2.5 pr-5 text-white shadow-lift sm:flex" style="--d:400">
+            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-gold text-ink"><span class="icon h-4 w-4" data-icon="heart"></span></span>
+            <span class="text-sm font-medium">Made with care</span>
+          </div>
+        </div>
+
+        <div class="order-1 lg:order-2">
+          <p class="eyebrow reveal">About Swastik</p>
+          <h2 id="about-title" class="h-section reveal mt-5" style="--d:80">More Than <span class="serif-accent">Just</span> Food.</h2>
+          <p class="reveal mt-6 text-lg leading-relaxed text-body/70" style="--d:160">
+            At Swastik Food Zone, we believe great food brings people together. From delicious pizzas and loaded burgers to refreshing beverages and sweet treats, every visit is an opportunity to enjoy something special.
+          </p>
+          <ul class="reveal mt-9 grid gap-4 sm:grid-cols-2" style="--d:240">
+            <li class="flex items-start gap-3"><span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gold-soft text-ink"><span class="icon h-4 w-4" data-icon="flame"></span></span><span><strong class="block font-semibold">Made to order</strong><span class="text-sm text-body/60">Hot, fresh and full of flavour.</span></span></li>
+            <li class="flex items-start gap-3"><span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gold-soft text-ink"><span class="icon h-4 w-4" data-icon="leaf"></span></span><span><strong class="block font-semibold">Pure vegetarian</strong><span class="text-sm text-body/60">A menu everyone can enjoy.</span></span></li>
+            <li class="flex items-start gap-3"><span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gold-soft text-ink"><span class="icon h-4 w-4" data-icon="smile"></span></span><span><strong class="block font-semibold">Family friendly</strong><span class="text-sm text-body/60">Quick bites to long catch-ups.</span></span></li>
+            <li class="flex items-start gap-3"><span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gold-soft text-ink"><span class="icon h-4 w-4" data-icon="map-pin"></span></span><span><strong class="block font-semibold">Heart of Junagadh</strong><span class="text-sm text-body/60">Right near Talav Gate.</span></span></li>
+          </ul>
+          <div class="reveal mt-10 flex flex-col gap-3 min-[400px]:flex-row" style="--d:320">
+            <a href="#menu" class="btn-dark">See the Menu <span class="icon h-4 w-4" data-icon="arrow-right"></span></a>
+            <a href="#contact" class="btn-ghost-dark">Plan a Visit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SPECIALTIES ===================== -->
+    <section id="specialties" class="section bg-white" aria-labelledby="spec-title">
+      <div class="container-site">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div class="max-w-2xl">
+            <p class="eyebrow reveal">Our Specialties</p>
+            <h2 id="spec-title" class="h-section reveal mt-5" style="--d:80">Made to <span class="serif-accent">crave.</span></h2>
+          </div>
+          <p class="reveal max-w-sm text-body/65 md:text-right" style="--d:160">Seven categories of comfort favourites — pick one to jump straight to it on the menu.</p>
+        </div>
+
+        <div id="category-grid" class="no-scrollbar -mx-5 mt-12 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-2 sm:-mx-8 sm:scroll-px-8 sm:px-8 md:mx-0 md:grid md:grid-cols-2 md:gap-5 md:overflow-visible md:px-0 lg:grid-cols-4 lg:grid-rows-[repeat(3,minmax(0,250px))]">
+          <!-- rendered from js/config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MENU ===================== -->
+    <section id="menu" class="section bg-paper" aria-labelledby="menu-title">
+      <div class="container-site">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="eyebrow reveal justify-center">From Our Kitchen</p>
+          <h2 id="menu-title" class="h-section reveal mt-5" style="--d:80">The <span class="serif-accent">Menu</span></h2>
+          <p class="reveal mt-5 text-body/65" style="--d:160">
+            <span class="inline-flex items-center gap-2 align-middle"><span class="veg-mark" aria-hidden="true"></span><strong class="font-semibold text-body">100% pure vegetarian.</strong></span>
+            Freshly prepared favourites, made to order.
+          </p>
+        </div>
+
+        <div class="reveal relative mt-10" style="--d:200">
+          <div id="menu-filters" class="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:-mx-8 sm:px-8 md:mx-0 md:flex-wrap md:justify-center md:px-0" role="group" aria-label="Filter menu by category">
+            <!-- rendered from js/config.js -->
+          </div>
+        </div>
+
+        <p id="menu-status" class="sr-only" aria-live="polite"></p>
+        <div id="menu-grid" class="mt-10 grid gap-5 sm:grid-cols-2 lg:mt-12 lg:grid-cols-3 lg:gap-7">
+          <!-- rendered from js/config.js -->
+        </div>
+
+        <div class="reveal mt-14 flex flex-col items-center gap-4 rounded-[28px] bg-ink px-6 py-8 text-center text-white sm:flex-row sm:justify-between sm:px-10 sm:text-left">
+          <div>
+            <p class="text-lg font-semibold">Want to know today's prices or specials?</p>
+            <p class="mt-1 text-sm text-white/60">Message us on WhatsApp — we reply quickly.</p>
+          </div>
+          <a data-link="whatsapp" href="https://wa.me/918156073175" target="_blank" rel="noopener" class="btn-gold shrink-0"><span class="icon h-5 w-5" data-icon="whatsapp"></span> Chat on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE US ===================== -->
+    <section id="why" class="section relative overflow-hidden bg-ink text-white" aria-labelledby="why-title">
+      <div class="hero-glow pointer-events-none absolute -left-40 bottom-0 h-[520px] w-[520px]"></div>
+      <div class="container-site relative grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
+        <div class="lg:sticky lg:top-32 lg:self-start">
+          <p class="eyebrow eyebrow-light reveal">Why Swastik</p>
+          <h2 id="why-title" class="h-section reveal mt-5" style="--d:80">Every plate, <span class="serif-accent text-gold">a good moment.</span></h2>
+          <p class="reveal mt-6 max-w-md text-lg leading-relaxed text-white/60" style="--d:160">Simple promises we keep on every order — whether it's a quick bite or a long evening with family and friends.</p>
+          <a href="#contact" class="btn-ghost-light reveal mt-9" style="--d:240">Come visit us <span class="icon h-4 w-4" data-icon="arrow-up-right"></span></a>
+        </div>
+        <ul class="grid gap-4 sm:grid-cols-2 sm:gap-5">
+          <li class="reveal group rounded-[28px] border border-white/10 bg-white/[.03] p-7 transition-colors duration-500 hover:border-gold/40 hover:bg-white/[.05] sm:p-8" style="--d:0">
+            <span class="flex h-14 w-14 items-center justify-center rounded-2xl border border-gold/30 text-gold transition-colors duration-500 group-hover:bg-gold group-hover:text-ink"><span class="icon h-6 w-6" data-icon="flame"></span></span>
+            <h3 class="mt-8 text-xl font-semibold tracking-tight">Freshly Prepared Food</h3>
+            <p class="mt-3 leading-relaxed text-white/55">Every order is made fresh in our kitchen, so it reaches you hot and at its best.</p>
+          </li>
+          <li class="reveal group rounded-[28px] border border-white/10 bg-white/[.03] p-7 transition-colors duration-500 hover:border-gold/40 hover:bg-white/[.05] sm:mt-12 sm:p-8" style="--d:120">
+            <span class="flex h-14 w-14 items-center justify-center rounded-2xl border border-gold/30 text-gold transition-colors duration-500 group-hover:bg-gold group-hover:text-ink"><span class="icon h-6 w-6" data-icon="sparkles"></span></span>
+            <h3 class="mt-8 text-xl font-semibold tracking-tight">Delicious Flavours</h3>
+            <p class="mt-3 leading-relaxed text-white/55">Bold sauces, melted cheese and balanced spices — comfort food done properly.</p>
+          </li>
+          <li class="reveal group rounded-[28px] border border-white/10 bg-white/[.03] p-7 transition-colors duration-500 hover:border-gold/40 hover:bg-white/[.05] sm:p-8" style="--d:200">
+            <span class="flex h-14 w-14 items-center justify-center rounded-2xl border border-gold/30 text-gold transition-colors duration-500 group-hover:bg-gold group-hover:text-ink"><span class="icon h-6 w-6" data-icon="leaf"></span></span>
+            <h3 class="mt-8 text-xl font-semibold tracking-tight">Pure Vegetarian Favourites</h3>
+            <p class="mt-3 leading-relaxed text-white/55">A completely vegetarian menu, so the whole family can order with confidence.</p>
+          </li>
+          <li class="reveal group rounded-[28px] border border-white/10 bg-white/[.03] p-7 transition-colors duration-500 hover:border-gold/40 hover:bg-white/[.05] sm:mt-12 sm:p-8" style="--d:280">
+            <span class="flex h-14 w-14 items-center justify-center rounded-2xl border border-gold/30 text-gold transition-colors duration-500 group-hover:bg-gold group-hover:text-ink"><span class="icon h-6 w-6" data-icon="heart"></span></span>
+            <h3 class="mt-8 text-xl font-semibold tracking-tight">Memorable Food Experiences</h3>
+            <p class="mt-3 leading-relaxed text-white/55">Warm service and a relaxed space made for celebrations, catch-ups and everyday treats.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== PARALLAX BANNER ===================== -->
+    <section class="relative overflow-hidden bg-ink" aria-label="Visit Swastik Food Zone">
+      <div class="absolute inset-[-12%_0]" data-parallax="0.12">
+        <picture>
+          <source type="image/avif" srcset="assets/images/pizza-woodfire-640.avif 640w, assets/images/pizza-woodfire-1280.avif 1280w" sizes="100vw" />
+          <source type="image/webp" srcset="assets/images/pizza-woodfire-640.webp 640w, assets/images/pizza-woodfire-1280.webp 1280w" sizes="100vw" />
+          <img src="assets/images/pizza-woodfire-1280.webp" width="1280" height="855" alt="" class="h-full w-full object-cover opacity-60" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-ink/30"></div>
+      <div class="container-site relative flex min-h-[440px] flex-col items-center justify-center py-24 text-center text-white sm:min-h-[520px]">
+        <p class="eyebrow eyebrow-light reveal justify-center">Good Food · Good Company</p>
+        <p class="reveal mt-5 text-[2.6rem] font-semibold leading-[1.02] tracking-[-0.04em] sm:text-6xl lg:text-7xl" style="--d:100">Come hungry.<br /><span class="serif-accent text-gold">Leave happy.</span></p>
+        <div class="reveal mt-9 flex flex-col gap-3 min-[400px]:flex-row" style="--d:200">
+          <a data-link="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Swastik+Food+Zone" target="_blank" rel="noopener" class="btn-gold"><span class="icon h-4 w-4" data-icon="navigation"></span> Get Directions</a>
+          <a data-link="tel" href="tel:+918156073175" class="btn-ghost-light"><span class="icon h-4 w-4" data-icon="phone"></span> Call Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section id="gallery" class="section bg-white" aria-labelledby="gallery-title">
+      <div class="container-site">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div>
+            <p class="eyebrow reveal">A Feast for the Eyes</p>
+            <h2 id="gallery-title" class="h-section reveal mt-5" style="--d:80">Food worth <span class="serif-accent">sharing.</span></h2>
+          </div>
+          <p class="reveal max-w-sm text-body/65 md:text-right" style="--d:160">Tap any photo to view it full screen.</p>
+        </div>
+        <div id="gallery-grid" class="mt-12 grid grid-flow-row-dense auto-rows-[150px] grid-cols-2 gap-3 min-[480px]:auto-rows-[190px] sm:gap-4 md:auto-rows-[200px] lg:auto-rows-[230px] lg:grid-cols-4 xl:gap-5">
+          <!-- rendered from js/config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INSTAGRAM ===================== -->
+    <section id="instagram" class="section bg-paper" aria-labelledby="ig-title">
+      <div class="container-site">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div>
+            <p class="eyebrow reveal">@<span data-text="igHandle">swastik_food_zone.29</span></p>
+            <h2 id="ig-title" class="h-section reveal mt-5" style="--d:80">Follow Our <span class="serif-accent">Food Journey</span></h2>
+          </div>
+          <a data-link="instagram" href="https://www.instagram.com/swastik_food_zone.29/" target="_blank" rel="noopener" class="btn-dark reveal self-start md:self-auto" style="--d:160"><span class="icon h-5 w-5" data-icon="instagram"></span> Follow Us on Instagram</a>
+        </div>
+        <div id="instagram-feed" class="mt-12">
+          <!-- rendered from js/config.js (instagram) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section bg-white" aria-labelledby="contact-title">
+      <div class="container-site">
+        <div class="max-w-2xl">
+          <p class="eyebrow reveal">Come Say Hello</p>
+          <h2 id="contact-title" class="h-section reveal mt-5" style="--d:80">Visit <span class="serif-accent">us</span> in Junagadh.</h2>
+        </div>
+
+        <div class="mt-12 grid gap-5 lg:grid-cols-[1fr_1.15fr] lg:gap-7">
+          <div class="grid gap-4 sm:grid-cols-2 sm:gap-5">
+            <address class="contact-card reveal not-italic sm:col-span-2">
+              <span class="contact-icon"><span class="icon" data-icon="map-pin"></span></span>
+              <span>
+                <span class="block text-sm font-semibold uppercase tracking-[0.16em] text-body/50">Address</span>
+                <span class="mt-2 block text-lg font-medium leading-snug" data-text="addressFull">Shop No. 4, Lake View Complex,<br />Near Talav Gate,<br />Junagadh, Gujarat – 362001, India</span>
+              </span>
+              <a data-link="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Swastik+Food+Zone" target="_blank" rel="noopener" class="btn-dark mt-1 self-start !min-h-[44px] text-sm"><span class="icon h-4 w-4" data-icon="navigation"></span> Get Directions</a>
+            </address>
+            <a data-link="tel" href="tel:+918156073175" class="contact-card reveal" style="--d:80">
+              <span class="contact-icon"><span class="icon" data-icon="phone"></span></span>
+              <span>
+                <span class="block text-sm font-semibold uppercase tracking-[0.16em] text-body/50">Call</span>
+                <span class="mt-2 block text-lg font-medium" data-text="phoneDisplay">+91 81560 73175</span>
+                <span class="mt-1 inline-flex items-center gap-1 text-sm text-body/55">Tap to call <span class="icon h-3.5 w-3.5" data-icon="arrow-up-right"></span></span>
+              </span>
+            </a>
+            <a data-link="whatsapp" href="https://wa.me/918156073175" target="_blank" rel="noopener" class="contact-card reveal" style="--d:140">
+              <span class="contact-icon"><span class="icon" data-icon="whatsapp"></span></span>
+              <span>
+                <span class="block text-sm font-semibold uppercase tracking-[0.16em] text-body/50">WhatsApp</span>
+                <span class="mt-2 block text-lg font-medium" data-text="phoneDisplay">+91 81560 73175</span>
+                <span class="mt-1 inline-flex items-center gap-1 text-sm text-body/55">Start a chat <span class="icon h-3.5 w-3.5" data-icon="arrow-up-right"></span></span>
+              </span>
+            </a>
+            <div class="contact-card reveal sm:col-span-2" style="--d:200">
+              <div class="flex items-start justify-between gap-4">
+                <span class="contact-icon"><span class="icon" data-icon="clock"></span></span>
+                <span id="open-status" class="hidden rounded-full px-3 py-1.5 text-xs font-semibold"></span>
+              </div>
+              <span>
+                <span class="block text-sm font-semibold uppercase tracking-[0.16em] text-body/50">Opening Hours</span>
+                <span class="mt-2 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 text-lg font-medium">
+                  <span data-text="hoursDays">Every day</span>
+                  <span data-text="hoursRange">Opens at 10:00 AM</span>
+                </span>
+                <span id="hours-note" class="mt-2 block text-sm text-body/55">Please call ahead to confirm closing time.</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="reveal relative min-h-[360px] overflow-hidden rounded-[28px] bg-paper shadow-soft lg:min-h-0" style="--d:120">
+            <a data-link="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Swastik+Food+Zone" target="_blank" rel="noopener" class="absolute inset-0 flex flex-col items-center justify-center gap-3 text-center text-sm font-medium text-body/60"><span class="icon h-6 w-6 text-ink" data-icon="map-pin"></span>Open location in Google Maps</a>
+            <iframe id="map-frame" title="Map showing Swastik Food Zone, Near Talav Gate, Junagadh" class="absolute inset-0 h-full w-full border-0 grayscale-[35%]" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+              src="https://www.google.com/maps?q=Swastik+Food+Zone,+Lake+View+Complex,+Near+Talav+Gate,+Junagadh,+Gujarat+362001&amp;output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-ink pt-20 text-white" aria-labelledby="footer-title">
+    <h2 id="footer-title" class="sr-only">Swastik Food Zone — site footer</h2>
+    <div class="container-site">
+      <div class="grid grid-cols-2 gap-x-6 gap-y-12 border-b border-white/10 pb-14 lg:grid-cols-[1.4fr_0.8fr_0.9fr_1.2fr] lg:gap-10">
+        <div class="col-span-2 lg:col-span-1">
+          <img src="assets/brand/logo-light.png" width="274" height="112" alt="Swastik Food Zone" class="h-12 w-auto" loading="lazy" />
+          <p class="mt-6 max-w-xs leading-relaxed text-white/55">Pure vegetarian pizzas, burgers, sandwiches, pasta, desserts and beverages — freshly prepared in the heart of Junagadh.</p>
+          <div class="mt-7 flex gap-3">
+            <a data-link="instagram" href="https://www.instagram.com/swastik_food_zone.29/" target="_blank" rel="noopener" class="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 transition-colors hover:border-gold hover:bg-gold hover:text-ink" aria-label="Swastik Food Zone on Instagram"><span class="icon" data-icon="instagram"></span></a>
+            <a data-link="whatsapp" href="https://wa.me/918156073175" target="_blank" rel="noopener" class="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 transition-colors hover:border-gold hover:bg-gold hover:text-ink" aria-label="Chat with Swastik Food Zone on WhatsApp"><span class="icon" data-icon="whatsapp"></span></a>
+            <a data-link="tel" href="tel:+918156073175" class="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 transition-colors hover:border-gold hover:bg-gold hover:text-ink" aria-label="Call Swastik Food Zone"><span class="icon" data-icon="phone"></span></a>
+          </div>
+        </div>
+        <nav aria-label="Footer">
+          <h3 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/40">Explore</h3>
+          <ul class="mt-5 space-y-3">
+            <li><a class="footer-link" href="#home">Home</a></li>
+            <li><a class="footer-link" href="#about">About</a></li>
+            <li><a class="footer-link" href="#menu">Menu</a></li>
+            <li><a class="footer-link" href="#gallery">Gallery</a></li>
+            <li><a class="footer-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h3 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/40">Menu</h3>
+          <ul id="footer-categories" class="mt-5 space-y-3"><!-- rendered from config --></ul>
+        </div>
+        <div class="col-span-2 lg:col-span-1">
+          <h3 class="text-xs font-semibold uppercase tracking-[0.2em] text-white/40">Visit Us</h3>
+          <ul class="mt-5 space-y-4 text-[0.95rem] text-white/60">
+            <li class="flex gap-3"><span class="icon mt-0.5 h-4 w-4 text-gold" data-icon="map-pin"></span><a data-link="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Swastik+Food+Zone" target="_blank" rel="noopener" class="hover:text-gold" data-text="addressFull">Shop No. 4, Lake View Complex, Near Talav Gate, Junagadh, Gujarat – 362001, India</a></li>
+            <li class="flex gap-3"><span class="icon mt-0.5 h-4 w-4 text-gold" data-icon="phone"></span><a data-link="tel" href="tel:+918156073175" class="hover:text-gold" data-text="phoneDisplay">+91 81560 73175</a></li>
+            <li class="flex gap-3"><span class="icon mt-0.5 h-4 w-4 text-gold" data-icon="clock"></span><span><span data-text="hoursDays">Every day</span> · <span data-text="hoursRange">Opens at 10:00 AM</span></span></li>
+            <li class="flex gap-3"><span class="icon mt-0.5 h-4 w-4 text-gold" data-icon="instagram"></span><a data-link="instagram" href="https://www.instagram.com/swastik_food_zone.29/" target="_blank" rel="noopener" class="hover:text-gold">@<span data-text="igHandle">swastik_food_zone.29</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="flex flex-col items-center justify-between gap-3 py-8 text-center text-sm text-white/40 sm:flex-row sm:text-left">
+        <p>© <span id="year">2026</span> Swastik Food Zone. All rights reserved.</p>
+        <p class="serif-accent text-base text-white/60">Good Food · Great Moments</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div id="lightbox" class="fixed inset-0 z-[70] flex items-center justify-center bg-ink/95 p-4 sm:p-10" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+    <button type="button" class="lb-close absolute right-4 top-4 z-10 flex h-12 w-12 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white hover:text-ink sm:right-8 sm:top-8" aria-label="Close image viewer"><span class="icon h-5 w-5" data-icon="x"></span></button>
+    <button type="button" class="lb-prev absolute left-2 top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white hover:text-ink sm:left-8" aria-label="Previous image"><span class="icon h-5 w-5" data-icon="chevron-left"></span></button>
+    <button type="button" class="lb-next absolute right-2 top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white hover:text-ink sm:right-8" aria-label="Next image"><span class="icon h-5 w-5" data-icon="chevron-right"></span></button>
+    <figure class="lb-figure flex max-h-full max-w-5xl flex-col items-center">
+      <img class="lb-img max-h-[78vh] w-auto max-w-full rounded-2xl object-contain" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" />
+      <figcaption class="lb-caption mt-4 text-center text-sm text-white/70"></figcaption>
+    </figure>
+  </div>
+
+  <!-- ===================== FLOATING BUTTONS ===================== -->
+  <button type="button" id="back-to-top" class="fixed z-[60] flex h-11 w-11 items-center justify-center rounded-full bg-white text-ink shadow-lift ring-1 ring-ink/10 transition-colors hover:bg-ink hover:text-gold" aria-label="Back to top"><span class="icon h-5 w-5" data-icon="arrow-up"></span></button>
+
+  <a id="whatsapp-fab" data-link="whatsapp" href="https://wa.me/918156073175" target="_blank" rel="noopener" class="fab-wa group fixed z-[60] flex items-center gap-3" aria-label="Chat with Swastik Food Zone on WhatsApp">
+    <span class="pointer-events-none hidden translate-x-2 rounded-full bg-ink px-4 py-2 text-sm font-medium text-white opacity-0 shadow-lift transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100 md:block">Chat with us</span>
+    <span class="relative flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_12px_30px_-8px_rgba(37,211,102,.65)] transition-transform duration-300 ease-premium group-hover:-translate-y-0.5 group-hover:scale-105">
+      <span class="wa-pulse absolute inset-0 rounded-full bg-[#25D366]" aria-hidden="true"></span>
+      <span class="icon relative h-7 w-7" data-icon="whatsapp"></span>
+    </span>
+  </a>
+
+  <script src="js/config.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
